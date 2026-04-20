@@ -8,4 +8,4 @@ while True:
 while True:
     except ValueError:
         print("Invalid input. Please enter a valid number for the half life.")
-        break
+        
